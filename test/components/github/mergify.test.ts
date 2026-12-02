@@ -48,14 +48,29 @@ describe('Mergify Component', () => {
     expect(autoApproveUpgradeRule).toBeDefined();
     expect(autoApproveUpgradeRule.conditions).toStrictEqual([
       'author=endor-projen[bot]',
-      'status-success=build',
-      'status-success=package-js',
+      'check-success=build',
+      'check-success=package-js',
     ]);
     expect(assignRule).toBeDefined();
     expect(assignRule.actions.assign.add_users).toStrictEqual(['daveshepherd']);
     expect(
       mergifyConfiguration.merge_protections_settings.reporting_method,
     ).toBe('deployments');
+  });
+
+  it('uses check conditions instead of the retired status conditions', () => {
+    const project = createProject({ autoMerge: true });
+
+    const output = synthSnapshot(project);
+    const mergifyConfiguration = yaml.parse(output['.mergify.yml']);
+
+    expect(output['.mergify.yml']).not.toMatch(/status-(success|failure|neutral)/);
+    expect(mergifyConfiguration.queue_rules[0].queue_conditions).toEqual(
+      expect.arrayContaining(['check-success=build', 'check-success=package-js']),
+    );
+    expect(mergifyConfiguration.pull_request_rules[0].conditions).toEqual(
+      expect.arrayContaining(['check-success=build', 'check-success=package-js']),
+    );
   });
 
   it('supports custom assignees', () => {
@@ -248,9 +263,9 @@ describe('Mergify Component', () => {
       );
       expect(rule.conditions).toStrictEqual([
         'author=endor-projen[bot]',
-        'status-success=build',
-        'status-success=package-js',
-        'status-success=lint',
+        'check-success=build',
+        'check-success=package-js',
+        'check-success=lint',
       ]);
     });
 
@@ -275,7 +290,7 @@ describe('Mergify Component', () => {
     const output = synthSnapshot(project);
     const queue = yaml.parse(output['.mergify.yml']).queue_rules[0];
     expect(queue.queue_conditions).toContain(
-      `status-success=${CodeQl.CHECK_NAME}`,
+      `check-success=${CodeQl.CHECK_NAME}`,
     );
     expect(output[GUIDE]).toContain('\n## Code scanning\n');
   });
