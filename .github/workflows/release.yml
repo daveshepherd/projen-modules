@@ -41,12 +41,12 @@ jobs:
         id: setup_pnpm
         uses: pnpm/action-setup@v6.1.1
         with:
-          version: 12.21.0
+          version: 12.25.1
       - name: Setup Node.js
         id: setup_node_js
         uses: actions/setup-node@v7.1.0
         with:
-          node-version: 24.x
+          node-version: 26.x
           package-manager-cache: false
       - name: Install dependencies
         id: install_dependencies
@@ -94,7 +94,7 @@ jobs:
     steps:
       - uses: actions/setup-node@v7.1.0
         with:
-          node-version: 24.x
+          node-version: 26.x
           package-manager-cache: false
       - name: Download build artifacts
         id: download_build_artifacts
@@ -144,7 +144,7 @@ jobs:
         id: setup_pnpm
         uses: pnpm/action-setup@v6.1.1
         with:
-          version: 12.21.0
+          version: 12.25.1
       - name: Checkout
         id: checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -185,7 +185,7 @@ jobs:
     steps:
       - uses: actions/setup-node@v7.1.0
         with:
-          node-version: 24.x
+          node-version: 26.x
           package-manager-cache: false
       - uses: actions/setup-python@v7.1.0
         with:
@@ -204,7 +204,7 @@ jobs:
         id: setup_pnpm
         uses: pnpm/action-setup@v6.1.1
         with:
-          version: 12.21.0
+          version: 12.25.1
       - name: Checkout
         id: checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1

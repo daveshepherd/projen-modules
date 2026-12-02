@@ -17,7 +17,7 @@ importers:
         version: 1.143.0
       '@mrgrain/jsii-struct-builder':
         specifier: ^0.7.64
-        version: 0.7.64(projen@0.105.2(constructs@10.8.1))
+        version: 0.7.64(projen@0.105.18(constructs@10.8.1))
       '@stylistic/eslint-plugin':
         specifier: ^2
         version: 2.13.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
@@ -65,16 +65,16 @@ importers:
         version: 1.143.0(supports-color@8.1.1)
       jsii-docgen:
         specifier: ^10.5.0
-        version: 10.13.6(jsii-rosetta@6.0.27(supports-color@8.1.1))
+        version: 10.13.6(jsii-rosetta@6.0.28(supports-color@8.1.1))
       jsii-pacmak:
         specifier: ^1.143.0
-        version: 1.143.0(jsii-rosetta@6.0.27(supports-color@8.1.1))
+        version: 1.143.0(jsii-rosetta@6.0.28(supports-color@8.1.1))
       jsii-rosetta:
         specifier: ~6.0.0
-        version: 6.0.27(supports-color@8.1.1)
+        version: 6.0.28(supports-color@8.1.1)
       projen:
-        specifier: 0.105.2
-        version: 0.105.2(constructs@10.8.1)
+        specifier: 0.105.18
+        version: 0.105.18(constructs@10.8.1)
       ts-jest:
         specifier: ^29
         version: 29.4.15(@babel/core@7.29.13(supports-color@8.1.1))(@jest/transform@30.5.2(supports-color@8.1.1))(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.13(supports-color@8.1.1))(supports-color@8.1.1))(jest-util@30.5.1)(jest@30.5.2(@types/node@22.20.7)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@22.20.7)(typescript@6.0.3)))(typescript@6.0.3)
@@ -1186,8 +1186,8 @@ packages:
   create-require@1.1.1:
     resolution: {integrity: sha512-dcKFX3jn0MpIaXjisoRvexIJVEKzaq7z2rZKxf+MSr9TkdmHmsU4m2lcLojrj/FHl8mk5VxMmYA+ftRkP/3oKQ==}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   data-view-buffer@1.0.2:
@@ -2034,8 +2034,8 @@ packages:
     engines: {node: '>= 14.17.0'}
     hasBin: true
 
-  jsii-rosetta@6.0.27:
-    resolution: {integrity: sha512-+f/YJd4dO48AzPW9SS0ZEtabAEDbvmRbZUFsbC32pszMpF7nF5Qk/cs05DefhZALrh0NV/E9VSy5tFpHsmX9TQ==}
+  jsii-rosetta@6.0.28:
+    resolution: {integrity: sha512-C3m7OzCyzVL1hyJ+0C01PO5qL3USoTOlU6g70w4RoGji1jEmqn66IDME9JQYg/YNEMgHO2pbYumJFdOAXLN00g==}
     engines: {node: '>= 22.13.0'}
     hasBin: true
 
@@ -2358,8 +2358,8 @@ packages:
     resolution: {integrity: sha512-byhRAPguVKMQIj4kjJwJ5lAskVhfuiSdiYl/aLTWpgkGEmic2jYhJh1yE9ih8Ox44Xg9ccCT11/S6QrzSJuNrg==}
     engines: {node: ^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0}
 
-  projen@0.105.2:
-    resolution: {integrity: sha512-/XQbkyy0V/uuxs907tkLT1V2RJ8A4IixGFW/DT43wQ+TJn35aa5kI0NooJ/WR7+WztPO6CL9wRrR2VhShD5ORQ==}
+  projen@0.105.18:
+    resolution: {integrity: sha512-QAXU9kzCEwhBbjowU3bQ+ttZHLC3CPatX1icWuGcXABbpT+ZuWtt+0gr7EQqctL9febnQV++EVUX9C7QC15neQ==}
     engines: {node: '>= 22.13.0'}
     hasBin: true
     peerDependencies:
@@ -3405,10 +3405,10 @@ snapshots:
 
   '@jsii/spec@1.143.0': {}
 
-  '@mrgrain/jsii-struct-builder@0.7.64(projen@0.105.2(constructs@10.8.1))':
+  '@mrgrain/jsii-struct-builder@0.7.64(projen@0.105.18(constructs@10.8.1))':
     dependencies:
       '@jsii/spec': 1.143.0
-      projen: 0.105.2(constructs@10.8.1)
+      projen: 0.105.18(constructs@10.8.1)
 
   '@nodable/entities@3.1.0': {}
 
@@ -3900,7 +3900,7 @@ snapshots:
 
   audit-ci@7.1.0:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       escape-string-regexp: 4.0.0
       event-stream: 4.0.1
       jju: 1.4.0
@@ -4156,7 +4156,7 @@ snapshots:
 
   create-require@1.1.1: {}
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -4456,7 +4456,7 @@ snapshots:
       '@types/estree': 1.0.10
       ajv: 6.15.0
       chalk: 4.1.2
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3(supports-color@8.1.1)
       escape-string-regexp: 4.0.0
       eslint-scope: 8.4.0
@@ -4511,7 +4511,7 @@ snapshots:
 
   execa@5.1.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       get-stream: 6.0.1
       human-signals: 2.1.0
       is-stream: 2.0.1
@@ -5277,19 +5277,19 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  jsii-docgen@10.13.6(jsii-rosetta@6.0.27(supports-color@8.1.1)):
+  jsii-docgen@10.13.6(jsii-rosetta@6.0.28(supports-color@8.1.1)):
     dependencies:
       '@jsii/spec': 1.143.0
       case: 1.6.3
       fast-glob: 3.3.3
       fs-extra: 10.1.0
       jsii-reflect: 1.143.0
-      jsii-rosetta: 6.0.27(supports-color@8.1.1)
+      jsii-rosetta: 6.0.28(supports-color@8.1.1)
       json-stream-stringify: 3.1.7
       semver: 7.8.6
       yargs: 16.2.2
 
-  jsii-pacmak@1.143.0(jsii-rosetta@6.0.27(supports-color@8.1.1)):
+  jsii-pacmak@1.143.0(jsii-rosetta@6.0.28(supports-color@8.1.1)):
     dependencies:
       '@jsii/check-node': 1.143.0
       '@jsii/spec': 1.143.0
@@ -5299,7 +5299,7 @@ snapshots:
       escape-string-regexp: 4.0.0
       fs-extra: 10.1.0
       jsii-reflect: 1.143.0
-      jsii-rosetta: 6.0.27(supports-color@8.1.1)
+      jsii-rosetta: 6.0.28(supports-color@8.1.1)
       semver: 7.8.6
       spdx-license-list: 6.12.0
       xmlbuilder: 15.1.1
@@ -5314,7 +5314,7 @@ snapshots:
       oo-ascii-tree: 1.143.0
       yargs: 17.7.3
 
-  jsii-rosetta@6.0.27(supports-color@8.1.1):
+  jsii-rosetta@6.0.28(supports-color@8.1.1):
     dependencies:
       '@jsii/check-node': 1.143.0
       '@jsii/spec': 1.143.0
@@ -5642,7 +5642,7 @@ snapshots:
       '@jest/schemas': 30.5.0
       ansi-styles: 5.2.0
 
-  projen@0.105.2(constructs@10.8.1):
+  projen@0.105.18(constructs@10.8.1):
     dependencies:
       constructs: 10.8.1
 
