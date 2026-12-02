@@ -346,7 +346,7 @@ queue_rules:
     queue_conditions:
       - "#approved-reviews-by>=1"
       - -label~=(do-not-merge)
-      - status-success=build
+      - check-success=build
       - -draft
     merge_method: squash
     commit_message_format:
@@ -360,12 +360,12 @@ pull_request_rules:
     conditions:
       - "#approved-reviews-by>=1"
       - -label~=(do-not-merge)
-      - status-success=build
+      - check-success=build
       - -draft
   - name: Automatic approval for projen upgrade pull requests
     conditions:
       - author=endor-projen[bot]
-      - status-success=build
+      - check-success=build
     actions:
       review:
         type: APPROVE

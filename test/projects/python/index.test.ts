@@ -107,7 +107,7 @@ Pull request titles must follow [Conventional Commits](https://www.conventionalc
       '#approved-reviews-by>=1',
       '-label~=(do-not-merge)',
       '-draft',
-      'status-success=CodeQL',
+      'check-success=CodeQL',
     ]);
     expect(output['README.md']).toContain('## GitHub Configuration');
   });

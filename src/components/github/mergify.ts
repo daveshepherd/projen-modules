@@ -191,8 +191,12 @@ export function configureMergify(
   // Mergify is exempt from the ruleset's code scanning rule, so the queue enforces it instead
   project.autoMerge?.addConditionsLater({
     render: () =>
-      codeScanning() ? [`status-success=${CodeQl.CHECK_NAME}`] : [],
+      codeScanning() ? [`check-success=${CodeQl.CHECK_NAME}`] : [],
   });
+
+  if (project.autoMerge) {
+    renameStatusConditions(project.autoMerge);
+  }
 
   const upgradeAuthor = `author=${options.upgradeAuthor ?? 'endor-projen[bot]'}`;
   const upgradeConditions = [upgradeAuthor];
@@ -248,9 +252,33 @@ export function configureMergify(
       0,
       upgradeConditions.length,
       upgradeAuthor,
-      ...buildJobIds().map((id) => `status-success=${id}`),
+      ...buildJobIds().map((id) => `check-success=${id}`),
     );
   });
+}
+
+/**
+ * Mergify is retiring the `status-success`, `status-failure` and
+ * `status-neutral` attributes in favour of `check-success`, `check-failure` and
+ * `check-neutral`, which match the same checks. projen still renders its build
+ * job conditions with `status-success`, and only through a private method that
+ * both the merge rule and the queue call, so that method is wrapped to rename
+ * them. Remove this once projen renders `check-success` itself.
+ */
+function renameStatusConditions(autoMerge: github.AutoMerge) {
+  const target = autoMerge as unknown as {
+    renderConditions?: () => Array<string | github.MergifyCondition>;
+  };
+  const render = target.renderConditions?.bind(autoMerge);
+  if (!render) {
+    return;
+  }
+  target.renderConditions = () =>
+    render().map((condition) =>
+      typeof condition === 'string'
+        ? condition.replace(/^status-(success|failure|neutral)=/, 'check-$1=')
+        : condition,
+    );
 }
 
 const GITHUB_CONFIGURATION_TITLE = 'GitHub Configuration';

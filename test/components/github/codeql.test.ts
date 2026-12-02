@@ -37,7 +37,7 @@ describe('CodeQL Component', () => {
     const mergify = yaml.parse(output['.mergify.yml']);
 
     expect(mergify.queue_rules[0].queue_conditions).toContain(
-      'status-success=CodeQL',
+      'check-success=CodeQL',
     );
     expect(output['docs/github-configuration.md']).toContain('## Code scanning');
     expect(output['docs/github-configuration.md']).toContain('**Require code scanning results**');
@@ -49,7 +49,7 @@ describe('CodeQL Component', () => {
 
     expect(output['.github/workflows/codeql.yml']).toBeUndefined();
     expect(mergify.queue_rules[0].queue_conditions).not.toContain(
-      'status-success=CodeQL',
+      'check-success=CodeQL',
     );
     expect(output['docs/github-configuration.md']).not.toContain('Code scanning');
   });

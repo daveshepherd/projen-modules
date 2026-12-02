@@ -84,15 +84,15 @@ A test project description.
     expect(autoApproveUpgradeRule).toBeDefined();
     expect(autoApproveUpgradeRule.conditions).toStrictEqual([
       'author=endor-projen[bot]',
-      'status-success=build',
-      'status-success=package-js',
+      'check-success=build',
+      'check-success=package-js',
     ]);
 
     //   - name: Automatic approval for projen upgrade pull requests
     //     conditions:
     //       - author=endor-projen[bot]
-    //       - status-success=build
-    //       - status-success=package-js
+    //       - check-success=build
+    //       - check-success=package-js
     //     actions:
     //       review:
     //         type: APPROVE
