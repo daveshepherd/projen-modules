@@ -7,8 +7,8 @@ A collection of custom projen modules, that can be used to bootstrap and maintai
 ## Getting Started
 
 Prerequisites:
-* Node.js 24
-* pnpm 12.21.0
+* Node.js 26
+* pnpm 12.25.1
 
 ```sh
 pnpm install

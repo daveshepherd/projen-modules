@@ -40,8 +40,8 @@ const project = new JsiiProject({
     },
   },
   // projen's default pnpm 10 reads settings that pnpm 12 ignores; match the version maintainers run
-  pnpmVersion: '12.21.0',
-  peerDeps: ['constructs', 'projen@0.* >=0.105.2'],
+  pnpmVersion: '12.25.1',
+  peerDeps: ['constructs', 'projen@0.* >=0.105.18'],
   projenrcTs: true,
   npmTrustedPublishing: true,
   publishToPypi: {
@@ -59,7 +59,7 @@ const project = new JsiiProject({
   // matches the compiler bundled with jsii 6.0; ts-jest 29 does not support TypeScript 7
   typescriptVersion: '~6.0.0',
   // Jest needs Node.js >= 24.9 to load projen's ESM-only dependencies (see jestOptions)
-  workflowNodeVersion: '24.x',
+  workflowNodeVersion: '26.x',
 });
 // projen renders an empty "pnpm" field for package resolutions, which pnpm >= 11 no longer reads
 project.package.file.addDeletionOverride('pnpm');
