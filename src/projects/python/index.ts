@@ -19,6 +19,13 @@ function getOptions(options: PythonPackageOptions) {
   const defaults = {
     name,
     pullRequestTemplate: true,
+    githubOptions: {
+      pullRequestLintOptions: {
+        // GitHub blocks pull_request_target on public repositories by default,
+        // and checking the title needs no secrets or write token
+        trigger: github.PullRequestLintTrigger.PULL_REQUEST,
+      },
+    },
     pullRequestTemplateContents: DEFAULT_PULL_REQUEST_TEMPLATE,
     // authenticate as the GitHub App, so mergify can approve upgrade pull requests
     projenCredentials: github.GithubCredentials.fromApp({}),

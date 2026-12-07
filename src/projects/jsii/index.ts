@@ -20,6 +20,13 @@ function getOptions(options: JsiiProjectOptions) {
     autoMerge: true,
     defaultReleaseBranch: 'main',
     gitignore: ['.npmrc', '.vscode'],
+    githubOptions: {
+      pullRequestLintOptions: {
+        // GitHub blocks pull_request_target on public repositories by default,
+        // and checking the title needs no secrets or write token
+        trigger: github.PullRequestLintTrigger.PULL_REQUEST,
+      },
+    },
     pullRequestTemplateContents: DEFAULT_PULL_REQUEST_TEMPLATE,
     projenrcTs: true,
     // authenticate as the GitHub App, so mergify can approve upgrade pull requests

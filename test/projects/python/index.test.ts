@@ -16,6 +16,10 @@ describe('Python Package', () => {
     const output = synthSnapshot(project);
 
     expect(output.CODEOWNERS).toBeDefined();
+    // GitHub blocks pull_request_target on public repositories by default
+    expect(output['.github/workflows/pull-request-lint.yml']).toContain(
+      '\non:\n  pull_request:\n',
+    );
     expect(output).toMatchSnapshot();
   });
 
