@@ -77,6 +77,9 @@ project.github
 // projen's built-in auditDeps cannot allowlist advisories, so audit-ci is used instead
 project.addDevDeps('audit-ci@^7');
 new JsonFile(project, 'audit-ci.json', {
+  // audit-ci >= 7.1.1 rejects unknown keys, such as projen's "//" marker key, but reads the config
+  // as JSONC, so the marker is written as a comment instead
+  allowComments: true,
   obj: {
     '$schema': 'https://github.com/IBM/audit-ci/raw/main/docs/schema.json',
     'high': true,

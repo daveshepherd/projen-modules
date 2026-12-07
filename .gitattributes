@@ -19,7 +19,7 @@
 /.projen/files.json linguist-generated
 /.projen/tasks.json linguist-generated
 /API.md linguist-generated
-/audit-ci.json linguist-generated
+/audit-ci.json linguist-generated linguist-language=JSON-with-Comments
 /CODEOWNERS linguist-generated
 /docs/github-configuration.md linguist-generated
 /LICENSE linguist-generated
