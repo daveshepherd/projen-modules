@@ -16,8 +16,8 @@ importers:
         specifier: ^1.143.0
         version: 1.143.0
       '@mrgrain/jsii-struct-builder':
-        specifier: ^0.7.64
-        version: 0.7.64(projen@0.105.18(constructs@10.8.1))
+        specifier: ^0.8.0
+        version: 0.8.0(projen@0.105.18(constructs@10.8.1))
       '@stylistic/eslint-plugin':
         specifier: ^2
         version: 2.13.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
@@ -65,7 +65,7 @@ importers:
         version: 1.143.0(supports-color@8.1.1)
       jsii-docgen:
         specifier: ^10.5.0
-        version: 10.13.6(jsii-rosetta@6.0.29(supports-color@8.1.1))
+        version: 10.13.7(jsii-rosetta@6.0.29(supports-color@8.1.1))
       jsii-pacmak:
         specifier: ^1.143.0
         version: 1.143.0(jsii-rosetta@6.0.29(supports-color@8.1.1))
@@ -465,8 +465,8 @@ packages:
     resolution: {integrity: sha512-37FQ1/6yzFBYVMSFkeDajUNjf/9OVgyi1zRh6aMGFjKfgiagVDoI83Pn2h5i3WgJzDXx556+BFevYtfYoS1dqg==}
     engines: {node: '>= 14.17.0'}
 
-  '@mrgrain/jsii-struct-builder@0.7.64':
-    resolution: {integrity: sha512-kWGe4Ob03IFFHpwcEnjj4xxreWbaIsCYS4mPjtanGFzHoldJyJPnAupPAyAJtvjgY5XAsK6h/oIPmkJouvjvYg==}
+  '@mrgrain/jsii-struct-builder@0.8.0':
+    resolution: {integrity: sha512-zjVr/cWE8lJ3aPN/vlUOIEOJaqBWygu+jUHI/je6iQG/CPcs2m7rVBoT5L2+ZWywTNYkFT4cT0z/JoekbGJ0+w==}
     engines: {node: '>=18'}
     peerDependencies:
       projen: x.x.x
@@ -2016,8 +2016,8 @@ packages:
     engines: {node: '>= 14.17.0'}
     hasBin: true
 
-  jsii-docgen@10.13.6:
-    resolution: {integrity: sha512-0Qe7mnbkD7wp4kxzqMeWZ/a5pzuf73YMgctmB3EobQH5J1HlQLc4G/SQGDiQBfVpDVZDfHMTRvwC0Ty1YpElIw==}
+  jsii-docgen@10.13.7:
+    resolution: {integrity: sha512-w+j20eJoi8d8AQ1Bv75bh+6imUFgoXbTJ1S3zenIkr6Del1glpMSmb8eMWCwRtholuMq+3AgK8eM+K8a+uyqSQ==}
     hasBin: true
     peerDependencies:
       jsii-rosetta: ^1.85.0 || ~5.0.14 || ~5.1.2 || ~5.2.0 || ~5.3.0 || ~5.4.0 || ~5.5.0 || ~5.6.0 || ~5.7.0 || ~5.8.0 || ~5.9.1 || ~6.0.0
@@ -3405,7 +3405,7 @@ snapshots:
 
   '@jsii/spec@1.143.0': {}
 
-  '@mrgrain/jsii-struct-builder@0.7.64(projen@0.105.18(constructs@10.8.1))':
+  '@mrgrain/jsii-struct-builder@0.8.0(projen@0.105.18(constructs@10.8.1))':
     dependencies:
       '@jsii/spec': 1.143.0
       projen: 0.105.18(constructs@10.8.1)
@@ -5277,7 +5277,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  jsii-docgen@10.13.6(jsii-rosetta@6.0.29(supports-color@8.1.1)):
+  jsii-docgen@10.13.7(jsii-rosetta@6.0.29(supports-color@8.1.1)):
     dependencies:
       '@jsii/spec': 1.143.0
       case: 1.6.3
