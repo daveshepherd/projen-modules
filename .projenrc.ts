@@ -32,10 +32,11 @@ const project = new JsiiProject({
       // install only versions published at least a day ago, in CI and locally
       minimumReleaseAge: 1440,
       // jest 30 still depends on vulnerable glob and minimatch majors, so force the patched releases
-      // (glob GHSA-3g3m-2fjr-6pw4, minimatch GHSA-g3hv-75wg-m249); remove once jest depends on them
+      // (glob GHSA-3g3m-2fjr-6pw4, minimatch GHSA-g3hv-75wg-m249 and GHSA-3924-r96c-gp9w); remove once
+      // jest and its dependencies depend on them
       overrides: {
         'glob@>=9.0.0 <14.0.2': '^14.0.6',
-        'minimatch@>=7.0.0 <11.0.1': '^11.0.9',
+        'minimatch@>=7.0.0 <11.0.10': '^11.0.10',
       },
     },
   },
