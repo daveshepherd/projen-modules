@@ -19,70 +19,70 @@ importers:
         specifier: ^0.8.1
         version: 0.8.1(projen@0.105.18(constructs@10.8.1))
       '@stylistic/eslint-plugin':
-        specifier: ^2
+        specifier: ^2.13.0
         version: 2.13.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@types/jest':
-        specifier: ^30
+        specifier: ^30.0.0
         version: 30.0.0
       '@types/node':
-        specifier: ^22
+        specifier: ^22.20.8
         version: 22.20.8
       '@typescript-eslint/eslint-plugin':
-        specifier: ^8
+        specifier: ^8.76.0
         version: 8.76.0(@typescript-eslint/parser@8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@typescript-eslint/parser':
-        specifier: ^8
+        specifier: ^8.76.0
         version: 8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       audit-ci:
-        specifier: ^7
+        specifier: ^7.1.1
         version: 7.1.1
       commit-and-tag-version:
-        specifier: ^13
+        specifier: ^13.6.1
         version: 13.6.1(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)
       constructs:
         specifier: 10.8.1
         version: 10.8.1
       eslint:
-        specifier: ^9
+        specifier: ^9.39.5
         version: 9.39.5(supports-color@8.1.1)
       eslint-import-resolver-typescript:
-        specifier: ^4
+        specifier: ^4.4.6
         version: 4.4.6(eslint-plugin-import@2.32.0)(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)
       eslint-plugin-import:
         specifier: ^2.32.0
         version: 2.32.0(@typescript-eslint/parser@8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-import-resolver-typescript@4.4.6)(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)
       jest:
-        specifier: ^30
+        specifier: ^30.5.2
         version: 30.5.2(@types/node@22.20.8)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@22.20.8)(typescript@6.0.3))
       jest-junit:
-        specifier: ^17
+        specifier: ^17.0.0
         version: 17.0.0
       jsii:
-        specifier: ~6.0.0
+        specifier: ~6.0.28
         version: 6.0.28(supports-color@8.1.1)
       jsii-diff:
         specifier: ^1.500.0
         version: 1.500.0(supports-color@8.1.1)
       jsii-docgen:
-        specifier: ^10.5.0
-        version: 10.13.9(jsii-rosetta@6.0.30(supports-color@8.1.1))
+        specifier: ^10.14.0
+        version: 10.14.0(jsii-rosetta@6.0.30(supports-color@8.1.1))
       jsii-pacmak:
         specifier: ^1.144.0
         version: 1.144.0(jsii-rosetta@6.0.30(supports-color@8.1.1))
       jsii-rosetta:
-        specifier: ~6.0.0
+        specifier: ~6.0.30
         version: 6.0.30(supports-color@8.1.1)
       projen:
         specifier: 0.105.18
         version: 0.105.18(constructs@10.8.1)
       ts-jest:
-        specifier: ^29
+        specifier: ^29.4.15
         version: 29.4.15(@babel/core@7.29.13(supports-color@8.1.1))(@jest/transform@30.5.2(supports-color@8.1.1))(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.13(supports-color@8.1.1))(supports-color@8.1.1))(jest-util@30.5.1)(jest@30.5.2(@types/node@22.20.8)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@22.20.8)(typescript@6.0.3)))(typescript@6.0.3)
       ts-node:
         specifier: ^10.9.2
         version: 10.9.2(@types/node@22.20.8)(typescript@6.0.3)
       typescript:
-        specifier: ~6.0.0
+        specifier: ~6.0.3
         version: 6.0.3
       yaml:
         specifier: ^2.9.1
@@ -2020,11 +2020,11 @@ packages:
     resolution: {integrity: sha512-TMsUJOusUlM2E2CqEYTA1TKRLWZqIx3MP8bLTFTLpQKcYINtDgP4tujBwXfta1Z1j8wAaoa1jKC2TlwI//bdHQ==}
     hasBin: true
 
-  jsii-docgen@10.13.9:
-    resolution: {integrity: sha512-G8sSi5Szy1ca2T+a/eDbqLPiWk9rI5g+cobUfotNG8TqCaSzqbLAbp0thtYQp8nMnU4eFyeT20KzVyEkmt8F6A==}
+  jsii-docgen@10.14.0:
+    resolution: {integrity: sha512-np9EV7z1Q62gm0QYk7UU2Zb2/gUlg1pER4n90a0f9crf2T7L3Q7igc2K7xa1Gwz9pmrzukgmLHpALRR34ymjuA==}
     hasBin: true
     peerDependencies:
-      jsii-rosetta: ^1.85.0 || ~5.0.14 || ~5.1.2 || ~5.2.0 || ~5.3.0 || ~5.4.0 || ~5.5.0 || ~5.6.0 || ~5.7.0 || ~5.8.0 || ~5.9.1 || ~6.0.0
+      jsii-rosetta: ^1.85.0 || ~5.0.14 || ~5.1.2 || ~5.2.0 || ~5.3.0 || ~5.4.0 || ~5.5.0 || ~5.6.0 || ~5.7.0 || ~5.8.0 || ~5.9.1 || ~6.0.0 || ~7.1.1
 
   jsii-pacmak@1.144.0:
     resolution: {integrity: sha512-w5wigkNwS0+Oa1FANEoCXNh7nsuqEulczwPRxSNL8WpjRFPGYJ87aKo4VrtSafydyR4rkc3KAu0lhnK4Ur2pcA==}
@@ -5297,7 +5297,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  jsii-docgen@10.13.9(jsii-rosetta@6.0.30(supports-color@8.1.1)):
+  jsii-docgen@10.14.0(jsii-rosetta@6.0.30(supports-color@8.1.1)):
     dependencies:
       '@jsii/spec': 1.500.0
       case: 1.6.3
