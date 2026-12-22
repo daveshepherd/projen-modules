@@ -35,7 +35,7 @@ importers:
         version: 8.76.0(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       audit-ci:
         specifier: ^7
-        version: 7.1.1
+        version: 7.1.2
       commit-and-tag-version:
         specifier: ^13
         version: 13.6.1(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)
@@ -983,8 +983,8 @@ packages:
     resolution: {integrity: sha512-hsU18Ae8CDTR6Kgu9DYf0EbCr/a5iGL0rytQDobUcdpYOKokk8LEjVphnXkDkgpi0wYVsqrXuP0bZxJaTqdgoA==}
     engines: {node: '>= 0.4'}
 
-  audit-ci@7.1.1:
-    resolution: {integrity: sha512-NjPGsMZM/p1JV6pzvit356gkhrzty/dEtQWPRlIExzRbnmAiBtdvtbV/67l9YvQOO2ULedGimHnwWZoOz9afsw==}
+  audit-ci@7.1.2:
+    resolution: {integrity: sha512-xQJ9PmDaGNQWZlE+6bJOsO9svd4++6d8B++b3n/jQnb9Y0Q7mAZELHe7IvQthUXiPtr3vbHSPU4FptLeiXWGug==}
     engines: {node: '>=16'}
     hasBin: true
 
@@ -3918,7 +3918,7 @@ snapshots:
 
   async-function@1.0.0: {}
 
-  audit-ci@7.1.1:
+  audit-ci@7.1.2:
     dependencies:
       cross-spawn: 7.1.2
       escape-string-regexp: 4.0.0
